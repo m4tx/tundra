@@ -23,11 +23,11 @@ async-trait = "0.1"
 bytes = "1"
 chrono = "0.4"
 clap = "4"
-cot = { version = "0.7", default-features = false }
+cot = { version = "0.8", default-features = false }
 dbus = "0.9"
 directories = "6"
 edit-distance = "2"
-gettext-rs = { version = "0.8", features = ["gettext-system"] }
+gettext-rs = { version = "0.9", features = ["gettext-system"] }
 gtk = { package = "gtk4", version = "0.11", features = ["v4_10"] }
 libadwaita = { version = "0.9", features = ["v1_3"] }
 log = "0.4"
